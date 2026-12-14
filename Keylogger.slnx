@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Keylogger/Keylogger.vcxproj" Id="ade62bff-8d95-4ffd-989b-54a3020bdab3" />
+</Solution>
